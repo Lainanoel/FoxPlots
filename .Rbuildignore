@@ -1,0 +1,16 @@
+^dev$
+^apps$
+^docs$
+^BUILD_LOG\.md$
+^CLAUDE\.md$
+^HOW_TO_USE\.md$
+^STUDY_GUIDE\.md$
+^\.here$
+^\.git$
+^\.gitignore$
+^\.claude$
+^Rplots\.pdf$
+^\.DS_Store$
+^.*\.Rproj$
+^\.Rproj\.user$
+^LICENSE\.md$
