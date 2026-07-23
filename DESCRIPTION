@@ -1,14 +1,15 @@
 Package: foxplots
 Title: Point-and-Click Data Exploration and Reshaping Toolkit
-Version: 0.6.0
+Version: 0.7.0
 Authors@R:
     person("Michael", "Fox", , "michaelfox0418@gmail.com", role = c("aut", "cre"))
 Description: A point-and-click toolkit, built on 'shiny', for importing,
     cleaning, reshaping, summarizing, visualizing, comparing, modeling, and
     exporting tabular data without writing R code. It bundles reusable Shiny
-    modules on a shared, unit-tested helper foundation and ships seven
+    modules on a shared, unit-tested helper foundation and ships eight
     ready-to-run apps: a full Data Explorer plus focused Reshape, Combine,
-    Compare Groups, Mixed Model Review, Map, and Regression tools.
+    Compare Groups, Mixed Model Review, GLMM Review, Map, and Regression
+    tools.
 License: MIT + file LICENSE
 Encoding: UTF-8
 RoxygenNote: 8.0.0
@@ -20,9 +21,11 @@ Imports:
     bslib,
     colourpicker,
     datasets,
+    DHARMa,
     dplyr,
     DT,
     emmeans,
+    glmmTMB,
     ggplot2,
     graphics,
     grDevices,
@@ -45,6 +48,7 @@ Imports:
     utils,
     writexl
 Suggests:
+    car,
     chromote,
     here,
     hexbin,
